@@ -190,5 +190,13 @@
     "typescript": "^5",
     "ultracite": "6.1.0",
     "vitest": "^4.0.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@heroui/shared-utils",
+      "@tsparticles/engine",
+      "esbuild",
+      "sharp"
+    ]
   }
 }
